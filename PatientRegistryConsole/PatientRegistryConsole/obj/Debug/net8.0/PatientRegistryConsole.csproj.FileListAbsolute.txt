@@ -1,0 +1,14 @@
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\bin\Debug\net8.0\PatientRegistryConsole.exe
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\bin\Debug\net8.0\PatientRegistryConsole.deps.json
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\bin\Debug\net8.0\PatientRegistryConsole.runtimeconfig.json
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\bin\Debug\net8.0\PatientRegistryConsole.dll
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\bin\Debug\net8.0\PatientRegistryConsole.pdb
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.AssemblyInfoInputs.cache
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.AssemblyInfo.cs
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.csproj.CoreCompileInputs.cache
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.dll
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\refint\PatientRegistryConsole.dll
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.pdb
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\PatientRegistryConsole.genruntimeconfig.cache
+C:\AbhilashKamuni\PatientRegistryConsole\PatientRegistryConsole\obj\Debug\net8.0\ref\PatientRegistryConsole.dll

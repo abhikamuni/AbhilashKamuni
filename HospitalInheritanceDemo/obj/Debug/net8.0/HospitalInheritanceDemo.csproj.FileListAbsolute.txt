@@ -1,0 +1,4 @@
+C:\AbhilashKamuni\HospitalInheritanceDemo\HospitalInheritanceDemo\obj\Debug\net8.0\HospitalInheritanceDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\AbhilashKamuni\HospitalInheritanceDemo\HospitalInheritanceDemo\obj\Debug\net8.0\HospitalInheritanceDemo.AssemblyInfoInputs.cache
+C:\AbhilashKamuni\HospitalInheritanceDemo\HospitalInheritanceDemo\obj\Debug\net8.0\HospitalInheritanceDemo.AssemblyInfo.cs
+C:\AbhilashKamuni\HospitalInheritanceDemo\HospitalInheritanceDemo\obj\Debug\net8.0\HospitalInheritanceDemo.csproj.CoreCompileInputs.cache

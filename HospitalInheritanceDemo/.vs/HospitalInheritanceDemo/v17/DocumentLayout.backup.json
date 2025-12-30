@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|c:\\abhilashkamuni\\hospitalinheritancedemo\\hospitalinheritancedemo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|solutionrelative:hospitalinheritancedemo\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|c:\\abhilashkamuni\\hospitalinheritancedemo\\hospitalinheritancedemo\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|solutionrelative:hospitalinheritancedemo\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|c:\\abhilashkamuni\\hospitalinheritancedemo\\hospitalinheritancedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|solutionrelative:hospitalinheritancedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|c:\\abhilashkamuni\\hospitalinheritancedemo\\hospitalinheritancedemo\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8533D0ED-3A20-4D0F-9A2B-3E7F77669DC1}|HospitalInheritanceDemo\\HospitalInheritanceDemo.csproj|solutionrelative:hospitalinheritancedemo\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalInheritanceDemo\\Doctor.cs",
+              "ToolTip": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Doctor.cs*",
+              "RelativeToolTip": "HospitalInheritanceDemo\\Doctor.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBwAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:12:54.738Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Person.cs",
+              "RelativeDocumentMoniker": "HospitalInheritanceDemo\\Person.cs",
+              "ToolTip": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Person.cs",
+              "RelativeToolTip": "HospitalInheritanceDemo\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:17:37.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalInheritanceDemo\\Program.cs",
+              "ToolTip": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Program.cs",
+              "RelativeToolTip": "HospitalInheritanceDemo\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:14:58.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Patient.cs",
+              "RelativeDocumentMoniker": "HospitalInheritanceDemo\\Patient.cs",
+              "ToolTip": "C:\\AbhilashKamuni\\HospitalInheritanceDemo\\HospitalInheritanceDemo\\Patient.cs",
+              "RelativeToolTip": "HospitalInheritanceDemo\\Patient.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:07:39.903Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

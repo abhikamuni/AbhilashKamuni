@@ -1,0 +1,54 @@
+﻿@page
+@model EHRAppointmentBooking.Pages.BookAppointmentModel
+
+@{
+    ViewData["Title"] = "Book Appointment";
+}
+
+<h1>Book Your Appointment - EHR System</h1>
+<p>Select a doctor, type, and slot. Watch the magic: booking triggers auto-logging in DB!</p>
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Input.DoctorID"></label>
+        <select asp-for="Input.DoctorID" asp-items="Model.Doctors" class="form-control">
+            <option value="">Choose Doctor</option>
+        </select>
+        <span asp-validation-for="Input.DoctorID" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Input.AppointmentType"></label>
+        <select asp-for="Input.AppointmentType" asp-items="Model.AppointmentTypes" class="form-control">
+            <option value="">Choose Type</option>
+        </select>
+        <span asp-validation-for="Input.AppointmentType" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Input.AppointmentDate"></label>
+        <select asp-for="Input.AppointmentDate" asp-items="Model.Slots" class="form-control">
+            <option value="">Choose Slot</option>
+        </select>
+        <span asp-validation-for="Input.AppointmentDate" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Book Now</button>
+</form>
+
+@if (Model.ConfirmedAppointment != null)
+{
+    <hr />
+    <h2>Booking Confirmed! </h2>
+    <div class="alert alert-success">
+        <p><strong>Appointment ID:</strong> @Model.ConfirmedAppointment.AppointmentID</p>
+        <p><strong>Date/Time:</strong> @Model.ConfirmedAppointment.AppointmentDate.ToString("g")</p>
+        <p><strong>Type:</strong> @Model.ConfirmedAppointment.AppointmentType</p>
+        <p><strong>Status:</strong> @Model.ConfirmedAppointment.Status</p>
+        <h3>Doctor Details:</h3>
+        <p><strong>Name:</strong> @Model.ConfirmedDoctor?.FirstName @Model.ConfirmedDoctor?.LastName</p>
+        <p><strong>Specialty:</strong> @Model.ConfirmedDoctor?.Specialty</p>
+        <p><strong>Email:</strong> @Model.ConfirmedDoctor?.Email</p>
+        <p><strong>Phone:</strong> @Model.ConfirmedDoctor?.Phone</p>
+    </div>
+    <p><em>Behind the scenes: A SQL trigger logged this booking automatically!</em></p>
+}
+
+

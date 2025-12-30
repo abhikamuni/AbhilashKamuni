@@ -1,0 +1,14 @@
+C:\HealthcareCSharpDemo\PatientRegistrationApp\bin\Debug\net9.0\PatientRegistrationApp.exe
+C:\HealthcareCSharpDemo\PatientRegistrationApp\bin\Debug\net9.0\PatientRegistrationApp.deps.json
+C:\HealthcareCSharpDemo\PatientRegistrationApp\bin\Debug\net9.0\PatientRegistrationApp.runtimeconfig.json
+C:\HealthcareCSharpDemo\PatientRegistrationApp\bin\Debug\net9.0\PatientRegistrationApp.dll
+C:\HealthcareCSharpDemo\PatientRegistrationApp\bin\Debug\net9.0\PatientRegistrationApp.pdb
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.AssemblyInfoInputs.cache
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.AssemblyInfo.cs
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.csproj.CoreCompileInputs.cache
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.dll
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\refint\PatientRegistrationApp.dll
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.pdb
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\PatientRegistrationApp.genruntimeconfig.cache
+C:\HealthcareCSharpDemo\PatientRegistrationApp\obj\Debug\net9.0\ref\PatientRegistrationApp.dll

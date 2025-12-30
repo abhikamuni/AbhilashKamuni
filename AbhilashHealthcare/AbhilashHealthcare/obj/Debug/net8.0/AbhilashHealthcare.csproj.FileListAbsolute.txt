@@ -1,0 +1,14 @@
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\bin\Debug\net8.0\AbhilashHealthcare.exe
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\bin\Debug\net8.0\AbhilashHealthcare.deps.json
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\bin\Debug\net8.0\AbhilashHealthcare.runtimeconfig.json
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\bin\Debug\net8.0\AbhilashHealthcare.dll
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\bin\Debug\net8.0\AbhilashHealthcare.pdb
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.GeneratedMSBuildEditorConfig.editorconfig
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.AssemblyInfoInputs.cache
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.AssemblyInfo.cs
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.csproj.CoreCompileInputs.cache
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.dll
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\refint\AbhilashHealthcare.dll
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.pdb
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\AbhilashHealthcare.genruntimeconfig.cache
+C:\AbhilashKamuni\AbhilashHealthcare\AbhilashHealthcare\obj\Debug\net8.0\ref\AbhilashHealthcare.dll

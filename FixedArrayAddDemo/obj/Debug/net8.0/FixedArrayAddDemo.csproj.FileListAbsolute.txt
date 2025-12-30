@@ -1,0 +1,14 @@
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\bin\Debug\net8.0\FixedArrayAddDemo.exe
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\bin\Debug\net8.0\FixedArrayAddDemo.deps.json
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\bin\Debug\net8.0\FixedArrayAddDemo.runtimeconfig.json
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\bin\Debug\net8.0\FixedArrayAddDemo.dll
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\bin\Debug\net8.0\FixedArrayAddDemo.pdb
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.AssemblyInfoInputs.cache
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.AssemblyInfo.cs
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.csproj.CoreCompileInputs.cache
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.dll
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\refint\FixedArrayAddDemo.dll
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.pdb
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\FixedArrayAddDemo.genruntimeconfig.cache
+C:\AbhilashKamuni\FixedArrayAddDemo\FixedArrayAddDemo\obj\Debug\net8.0\ref\FixedArrayAddDemo.dll

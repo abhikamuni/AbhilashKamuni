@@ -1,0 +1,14 @@
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.AssemblyInfoInputs.cache
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.AssemblyInfo.cs
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.csproj.CoreCompileInputs.cache
+C:\HealthcareCSharpDemo\AppointmentMenu\bin\Debug\net9.0\AppointmentMenu.exe
+C:\HealthcareCSharpDemo\AppointmentMenu\bin\Debug\net9.0\AppointmentMenu.deps.json
+C:\HealthcareCSharpDemo\AppointmentMenu\bin\Debug\net9.0\AppointmentMenu.runtimeconfig.json
+C:\HealthcareCSharpDemo\AppointmentMenu\bin\Debug\net9.0\AppointmentMenu.dll
+C:\HealthcareCSharpDemo\AppointmentMenu\bin\Debug\net9.0\AppointmentMenu.pdb
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.dll
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\refint\AppointmentMenu.dll
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.pdb
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\AppointmentMenu.genruntimeconfig.cache
+C:\HealthcareCSharpDemo\AppointmentMenu\obj\Debug\net9.0\ref\AppointmentMenu.dll

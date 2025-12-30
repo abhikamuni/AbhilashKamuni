@@ -1,0 +1,14 @@
+C:\DotnetDemo\DemoApp\bin\Debug\net9.0\DemoApp.exe
+C:\DotnetDemo\DemoApp\bin\Debug\net9.0\DemoApp.deps.json
+C:\DotnetDemo\DemoApp\bin\Debug\net9.0\DemoApp.runtimeconfig.json
+C:\DotnetDemo\DemoApp\bin\Debug\net9.0\DemoApp.dll
+C:\DotnetDemo\DemoApp\bin\Debug\net9.0\DemoApp.pdb
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.AssemblyInfoInputs.cache
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.AssemblyInfo.cs
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.csproj.CoreCompileInputs.cache
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.dll
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\refint\DemoApp.dll
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.pdb
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\DemoApp.genruntimeconfig.cache
+C:\DotnetDemo\DemoApp\obj\Debug\net9.0\ref\DemoApp.dll

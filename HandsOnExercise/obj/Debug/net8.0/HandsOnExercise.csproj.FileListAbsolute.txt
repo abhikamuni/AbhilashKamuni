@@ -1,0 +1,14 @@
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\bin\Debug\net8.0\HandsOnExercise.exe
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\bin\Debug\net8.0\HandsOnExercise.deps.json
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\bin\Debug\net8.0\HandsOnExercise.runtimeconfig.json
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\bin\Debug\net8.0\HandsOnExercise.dll
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\bin\Debug\net8.0\HandsOnExercise.pdb
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.AssemblyInfoInputs.cache
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.AssemblyInfo.cs
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.csproj.CoreCompileInputs.cache
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.dll
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\refint\HandsOnExercise.dll
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.pdb
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\HandsOnExercise.genruntimeconfig.cache
+C:\AbhilashKamuni\HandsOnExercise\HandsOnExercise\obj\Debug\net8.0\ref\HandsOnExercise.dll
